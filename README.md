@@ -1,36 +1,53 @@
-# Olá, eu sou o Daniel 
+# Olá, eu sou o Daniel Pereira 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas (4º período) | SDR B2B em SaaS** 📍 Anápolis, GO 🇧🇷
+**Especialista em RevOps / Gestão de Performance**  
+**Performance & Growth · Dados, métricas e crescimento**  
+📍 Anápolis, GO, Brasil
 
-Combino a visão de negócio de quem atua em vendas B2B com a base técnica de quem está aprendendo a programar. Meu foco é crescer na área de **projetos e liderança de pessoas**, sem perder a base técnica.
+Atuo com **Revenue Operations (RevOps) e gestão de performance**, usando dados, métricas e melhoria de processos para apoiar decisões e impulsionar crescimento. Estou em aprendizado contínuo em **dados** e também sou estudante de **Análise e Desenvolvimento de Sistemas (4º período)**, o que fortalece minha base técnica e analítica.
 
 ## Sobre mim
-- 🎓 Cursando ADS, 4º período
-- 💼 Atuo como SDR B2B em uma empresa de SaaS
-- 💻 Base sólida em **C**, com o pé na lógica e no funcionamento de baixo nível
-- ☕ Começando a estudar **Java** e orientação a objetos
-- 📊 Perfil analítico, com comunicação clara e gosto por organizar processos
-- 🎯 Objetivo: [ex.: atuar em gestão de projetos de tecnologia / vaga desenvolvimento ou projetos]
+
+- 💼 **Especialista em RevOps / Gestão de Performance**
+- 📊 Aprendizado e atuação com **dados**, métricas de receita e funil
+- 🚀 Foco em **Performance & Growth** e melhoria de processos
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**, no 4º período
+- 💻 Base técnica em **C** e estudos em **Java**
+- 🔐 Interesse em **Segurança da Informação** e **DevOps**
+- 🎯 Objetivo: crescer em dados, RevOps e liderança, unindo análise, automação e estratégia
 
 ## Tecnologias e ferramentas
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+
+### Linguagens
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Ferramentas
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Apache Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 ## Competências
-- Comunicação e relacionamento com clientes (B2B)
-- Prospecção, qualificação de leads e uso de CRM
-- Análise de dados e acompanhamento de métricas
-- Organização de projetos e trabalho em equipe
-- Análises de dados
-- Estratégias e lógicas
+
+- Revenue Operations (RevOps) e gestão de performance
+- Análise de dados, funil de receita e indicadores de crescimento
+- CRM, qualidade de dados e organização de processos comerciais
+- Alinhamento entre marketing, vendas e customer success
+- Comunicação, relacionamento com clientes e trabalho em equipe
+- Estratégia, automação de processos e resolução de problemas
 
 ## Projetos em destaque
-- [Sistema de gerenciamento de produtos Java](https://github.com/Daniel-Pereira-TI-dpr/Projeto-Java--Produtos): Sistema  para cadastro e gerenciamento de produtos, desenvolvido em Java, com foco em aprendizado de Programação Orientada a Objetos (POO), organização de projetos e boas práticas de desenvolvimento.
-  
-- [Jogo Batalha naval em C ](https://github.com/Daniel-Pereira-TI-dpr/desafio-batalha-naval-Em-C/tree/main): Simulação de Batalha Naval em C puro: tabuleiro 10x10 com navios (horizontal, vertical e diagonais) validados por limites e sobreposição, e habilidades especiais em formato de cruz, cone e octaedro. 
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Sistema de Gerenciamento de Produtos](https://github.com/Daniel-Pereira-TI-dpr/Projeto-Java--Produtos) | Cadastro e gerenciamento de produtos e categorias, com organização em camadas. | Java 21, Maven, POO |
+| [Projetos em Java](https://github.com/Daniel-Pereira-TI-dpr/Projetos-em-JAVA) | Programas iniciais e exercícios de cursos e aprendizado em Java. | Java |
+| [Batalha Naval em C](https://github.com/Daniel-Pereira-TI-dpr/desafio-batalha-naval-Em-C) | Simulação de Batalha Naval em C, com tabuleiro 10×10, validação de posicionamento e habilidades especiais. | C |
 
 ## Contato
-[LinkedIn](https://br.linkedin.com/in/danielpereirati) · [E-mail](danielpereira167o@gmail.com)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/danielpereirati)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielpereira167o@gmail.com)
